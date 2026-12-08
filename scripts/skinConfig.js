@@ -471,7 +471,7 @@
                     {
                         majorServerVersions: [10],
                         urls: [
-                            'https://cdn.jsdelivr.net/gh/zenrac/Jellypane@main/jellypane.css', 
+                            'https://cdn.jsdelivr.net/gh/ranaldsgift/Jellypane@main/jellypane.css',
                             `${getKefinTweaksRoot()}skins/jellypane-kefin.css`
                         ]
                     },

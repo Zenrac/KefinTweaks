@@ -391,7 +391,7 @@ Section Customization
 | :---: |
 | ![Artwork support](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/cardformats.webp) |
 | 14 Different Border Styles |
-| ![Border styles](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/borders.webp) |  
+| ![Border styles](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/borders.webp) |
 
 &nbsp;
 
@@ -414,7 +414,7 @@ Spotlight Customization
 
 | Spotlight Section Variations |
 | :---: |
-| ![Spotlight sections](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/spotlights.webp) |  
+| ![Spotlight sections](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/spotlights.webp) |
 
 &nbsp;
 
@@ -425,7 +425,7 @@ Section Editor: Wizard
 
 | Section Creation Wizard |
 | :---: |
-| ![Section wizard](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/wizard.webp) |  
+| ![Section wizard](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/wizard.webp) |
 
 &nbsp;
 
