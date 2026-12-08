@@ -14,7 +14,7 @@
         const cfg = window.KefinTweaksConfig || {};
         // Prefer pinned tip (commit/tag); fall back to symbolic root (e.g. @latest)
         let root = String(cfg.kefinTweaksRootResolved || cfg.kefinTweaksRoot || '').trim();
-        if (!root) root = 'https://ranaldsgift.github.io/KefinTweaks/';
+        if (!root) root = 'https://zenrac.github.io/KefinTweaks/';
         if (root.charAt(root.length - 1) !== '/') root += '/';
         return root;
     }
@@ -475,7 +475,7 @@
                     {
                         majorServerVersions: [10],
                         urls: [
-                            'https://cdn.jsdelivr.net/gh/ranaldsgift/Jellypane@main/jellypane.css', 
+                            'https://cdn.jsdelivr.net/gh/zenrac/Jellypane@main/jellypane.css', 
                             `${getKefinTweaksRoot()}skins/jellypane-kefin.css`
                         ]
                     },

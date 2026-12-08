@@ -12,7 +12,7 @@
 </p>
 <p align="center">
 <a href="https://github.com/jellyfin/jellyfin/releases/latest"><img height="36px !important" alt="Jellyfin Latest Version" src="https://img.shields.io/badge/12.0-000?style=for-the-badge&logo=jellyfin&logoColor=b4c5fb&labelColor=08396c&color=0e0922"/></a><a href="https://github.com/jellyfin/jellyfin/releases/tags/v10.11.11"><img height="36px !important" alt="Jellyfin Latest Version" src="https://img.shields.io/badge/11.0-08396c?style=for-the-badge&labelColor=08396c&color=0e0922"/></a><a href="https://github.com/jellyfin/jellyfin/releases/tags/v10.10.7"><img height="36px !important" alt="Jellyfin Latest Version" src="https://img.shields.io/badge/10.0-08396c?style=for-the-badge&labelColor=08396c&color=0e0922"/></a>
-<img height="36px !important" alt="JS Delivr hits" src="https://img.shields.io/jsdelivr/gh/hm/ranaldsgift/kefintweaks?style=for-the-badge&logo=javascript&logoColor=b4c5fb&labelColor=08396c&color=0e0922&cacheSeconds=3600&label="/>
+<img height="36px !important" alt="JS Delivr hits" src="https://img.shields.io/jsdelivr/gh/hm/zenrac/kefintweaks?style=for-the-badge&logo=javascript&logoColor=b4c5fb&labelColor=08396c&color=0e0922&cacheSeconds=3600&label="/>
 <a href="https://discord.gg/ussYu37xKG"><img height="36px !important" alt="Jellyfin Community Discord KefinTweaks Channel" src="https://img.shields.io/badge/%23kefintweaks%20-000?style=for-the-badge&logo=discord&logoColor=b4c5fb&labelColor=08396c&color=0e0922"/></a>
 </p>
 
@@ -103,12 +103,12 @@ Note: The Slideshow at the top of the Home Screen in the video below is from the
 
 ```javascript
 const script = document.createElement("script");
-script.src = `https://cdn.jsdelivr.net/gh/ranaldsgift/KefinTweaks@latest/kefinTweaks-plugin.js`;
+script.src = `https://cdn.jsdelivr.net/gh/zenrac/KefinTweaks@latest/kefinTweaks-plugin.js`;
 script.async = true;
 document.head.appendChild(script);
 ```
 
-If you are hosting the script yourself, replace the `https://cdn.jsdelivr.net/gh/ranaldsgift/KefinTweaks@latest/` with your hosted location + `/KefinTweaks/`. You should be able to include the scripts in your jellyfin-web folder and access it from `/web/KefinTweaks` if you like.
+If you are hosting the script yourself, replace the `https://cdn.jsdelivr.net/gh/zenrac/KefinTweaks@latest/` with your hosted location + `/KefinTweaks/`. You should be able to include the scripts in your jellyfin-web folder and access it from `/web/KefinTweaks` if you like.
 
 3. **Navigate to the Plugins page and click on KefinTweaks**
 4. **Choose your preferred plugin version, or specify a custom source if you are self hosting the scripts**
@@ -389,9 +389,9 @@ Section Customization
 
 | All existing Jellyfin artwork types supported |
 | :---: |
-| ![Artwork support](https://raw.githubusercontent.com/ranaldsgift/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/cardformats.webp) |
+| ![Artwork support](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/cardformats.webp) |
 | 14 Different Border Styles |
-| ![Border styles](https://raw.githubusercontent.com/ranaldsgift/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/borders.webp) |  
+| ![Border styles](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/borders.webp) |  
 
 &nbsp;
 
@@ -414,7 +414,7 @@ Spotlight Customization
 
 | Spotlight Section Variations |
 | :---: |
-| ![Spotlight sections](https://raw.githubusercontent.com/ranaldsgift/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/spotlights.webp) |  
+| ![Spotlight sections](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/spotlights.webp) |  
 
 &nbsp;
 
@@ -425,7 +425,7 @@ Section Editor: Wizard
 
 | Section Creation Wizard |
 | :---: |
-| ![Section wizard](https://raw.githubusercontent.com/ranaldsgift/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/wizard.webp) |  
+| ![Section wizard](https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/experimental/pages/images/releases/v0.5/wizard.webp) |  
 
 &nbsp;
 
