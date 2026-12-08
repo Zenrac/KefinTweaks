@@ -27,8 +27,8 @@
     }
 
     // jsDelivr URL patterns
-    const JSDELIVR_BASE = 'https://cdn.jsdelivr.net/gh/ranaldsgift/KefinTweaks';
-    const GITHUB_REPO = 'ranaldsgift/KefinTweaks';
+    const JSDELIVR_BASE = 'https://cdn.jsdelivr.net/gh/zenrac/KefinTweaks';
+    const GITHUB_REPO = 'zenrac/KefinTweaks';
     const GITHUB_API_RELEASES = `https://api.github.com/repos/${GITHUB_REPO}/releases`;
 
     // Check if user is admin
@@ -610,7 +610,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
     }
 
     function isGithubJsdelivrKefinRoot(root) {
-        return /cdn\.jsdelivr\.net\/gh\/ranaldsgift\/KefinTweaks@/i.test(String(root || ''));
+        return /cdn\.jsdelivr\.net\/gh\/zenrac\/KefinTweaks@/i.test(String(root || ''));
     }
 
     function isSymbolicLatestRoot(root) {
@@ -689,7 +689,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
     }
 
     async function fetchLatestGithubRelease() {
-        const data = await fetchGithubJson('https://api.github.com/repos/ranaldsgift/KefinTweaks/releases/latest');
+        const data = await fetchGithubJson('https://api.github.com/repos/zenrac/KefinTweaks/releases/latest');
         if (!data?.tag_name) return null;
         const publishedAt = data.published_at ? new Date(data.published_at) : null;
         if (!publishedAt || Number.isNaN(publishedAt.getTime())) return null;
@@ -703,7 +703,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
         const normalized = normalizeReleaseTag(tag);
         if (!normalized) return null;
         const data = await fetchGithubJson(
-            `https://api.github.com/repos/ranaldsgift/KefinTweaks/releases/tags/${encodeURIComponent(normalized)}`
+            `https://api.github.com/repos/zenrac/KefinTweaks/releases/tags/${encodeURIComponent(normalized)}`
         );
         if (!data?.published_at) return null;
         const d = new Date(data.published_at);
@@ -713,7 +713,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
     async function fetchCommitDate(shaOrRef) {
         if (!shaOrRef) return null;
         const data = await fetchGithubJson(
-            `https://api.github.com/repos/ranaldsgift/KefinTweaks/commits/${encodeURIComponent(shaOrRef)}`
+            `https://api.github.com/repos/zenrac/KefinTweaks/commits/${encodeURIComponent(shaOrRef)}`
         );
         const iso = data?.commit?.committer?.date || data?.commit?.author?.date;
         if (!iso) return null;
@@ -927,8 +927,8 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
         };
 
         const releaseNotesUrl = tag
-            ? `https://github.com/ranaldsgift/KefinTweaks/releases/tag/${encodeURIComponent(tag)}`
-            : 'https://github.com/ranaldsgift/KefinTweaks/releases/latest';
+            ? `https://github.com/zenrac/KefinTweaks/releases/tag/${encodeURIComponent(tag)}`
+            : 'https://github.com/zenrac/KefinTweaks/releases/latest';
         const versionLabel = tag || 'a new version';
         const openReleaseNotes = () => {
             try {
@@ -1408,7 +1408,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
             return { sourceType: 'github', version: LATEST_RELEASE_NAME };
         }
 
-        const match = url.match(/cdn\.jsdelivr\.net\/gh\/ranaldsgift\/KefinTweaks@([^\/]+)\//);
+        const match = url.match(/cdn\.jsdelivr\.net\/gh\/zenrac\/KefinTweaks@([^\/]+)\//);
         
         if (!match) {
             return { sourceType: 'custom', version: null };
@@ -1684,7 +1684,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
                 <p>Thanks so much for installing KefinTweaks!</p>
                 <p>KefinTweaks is not maintained by the Jellyfin team, and as a result you are encouraged to seek support from me directly.</p>
                 <p>Sadly, there is <i>currently</i> no place suitable for discussion of plugins built by community members or fan-made projects in the official Jellyfin Discord, so please visit the <a href="https://discord.gg/v7P9CAvCKZ" target="_blank" style="color: #00a4dc; text-decoration: underline;">Jellyfin Community Discord</a> to find me (username: HighImKevin) and other users who would be happy to help you out.</p>
-                <p>Please also feel free to report bugs and request features from the <a href="https://github.com/ranaldsgift/KefinTweaks/issues" target="_blank" style="color: #00a4dc; text-decoration: underline;">Issues</a> page. The strength of this plugin relies on awesome community members like you, so thanks for using KefinTweaks!</p>
+                <p>Please also feel free to report bugs and request features from the <a href="https://github.com/zenrac/KefinTweaks/issues" target="_blank" style="color: #00a4dc; text-decoration: underline;">Issues</a> page. The strength of this plugin relies on awesome community members like you, so thanks for using KefinTweaks!</p>
             `;
         } else {
             // Update message with refresh instruction
@@ -2066,7 +2066,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
                 } else if (sourceInfo.version === LATEST_RELEASE_NAME) {
                     // Fetch the actual latest version number
                     try {
-                        const response = await fetch('https://api.github.com/repos/ranaldsgift/KefinTweaks/releases/latest');
+                        const response = await fetch('https://api.github.com/repos/zenrac/KefinTweaks/releases/latest');
                         if (response.ok) {
                             const data = await response.json();
                             const versionNumber = data.tag_name.replace(/^v/, '');
@@ -2260,7 +2260,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
                 } else if (sourceInfo.version === LATEST_RELEASE_NAME) {
                     // Fetch the actual latest version number
                     try {
-                        const response = await fetch('https://api.github.com/repos/ranaldsgift/KefinTweaks/releases/latest');
+                        const response = await fetch('https://api.github.com/repos/zenrac/KefinTweaks/releases/latest');
                         if (response.ok) {
                             const data = await response.json();
                             const versionNumber = data.tag_name.replace(/^v/, '');
@@ -2466,7 +2466,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
                 } else if (sourceInfo.version === LATEST_RELEASE_NAME) {
                     // Fetch the actual latest version number
                     try {
-                        const response = await fetch('https://api.github.com/repos/ranaldsgift/KefinTweaks/releases/latest');
+                        const response = await fetch('https://api.github.com/repos/zenrac/KefinTweaks/releases/latest');
                         if (response.ok) {
                             const data = await response.json();
                             const versionNumber = data.tag_name.replace(/^v/, '');
@@ -2619,7 +2619,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
                 let img = card.querySelector('img');
     
                 if (img) {
-                    img.src = 'https://raw.githubusercontent.com/ranaldsgift/KefinTweaks/refs/heads/main/logo.png';
+                    img.src = 'https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/main/logo.png';
                     img.style.width = 'auto';
                     img.style.height = '100%';
                     img.parentNode.style.background = 'linear-gradient(to bottom, #202020, #101010)';
@@ -2627,7 +2627,7 @@ window.KefinTweaksConfig = ${JSON.stringify(config, null, 2)};`;
                     img = document.createElement('div');
                     img.className = 'defaultCardBackground';
                     // give the gradient some color
-                    img.style.background = 'url(https://raw.githubusercontent.com/ranaldsgift/KefinTweaks/refs/heads/main/logo.png), linear-gradient(to bottom, #202020, #101010)';
+                    img.style.background = 'url(https://raw.githubusercontent.com/zenrac/KefinTweaks/refs/heads/main/logo.png), linear-gradient(to bottom, #202020, #101010)';
                     img.style.backgroundSize = 'contain';
                     img.style.backgroundPosition = 'center';
                     img.style.backgroundRepeat = 'no-repeat';
@@ -2972,7 +2972,7 @@ main.MuiBox-root .customPage.libraryPage:not(.noSecondaryNavPage)[data-kefin-cus
 
         if (latestMatch) {
             try {
-                const response = await fetch('https://api.github.com/repos/ranaldsgift/KefinTweaks/releases/latest');
+                const response = await fetch('https://api.github.com/repos/zenrac/KefinTweaks/releases/latest');
                 if (response.ok) {
                     const data = await response.json();
                     if (data && data.tag_name) {
@@ -2992,7 +2992,7 @@ main.MuiBox-root .customPage.libraryPage:not(.noSecondaryNavPage)[data-kefin-cus
 
         if (mainMatch) {
             try {
-                const response = await fetch('https://api.github.com/repos/ranaldsgift/KefinTweaks/commits/main');
+                const response = await fetch('https://api.github.com/repos/zenrac/KefinTweaks/commits/main');
                 if (response.ok) {
                     const commit = await response.json();
                     if (commit && commit.sha) {
@@ -3011,7 +3011,7 @@ main.MuiBox-root .customPage.libraryPage:not(.noSecondaryNavPage)[data-kefin-cus
 
         if (experimentalMatch) {
             try {
-                const response = await fetch('https://api.github.com/repos/ranaldsgift/KefinTweaks/commits/experimental');
+                const response = await fetch('https://api.github.com/repos/zenrac/KefinTweaks/commits/experimental');
                 if (response.ok) {
                     const commit = await response.json();
                     if (commit && commit.sha) {

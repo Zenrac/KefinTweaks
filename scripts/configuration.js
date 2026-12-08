@@ -375,7 +375,7 @@
             <div class="content-primary">
                 <div class="listItemBodyText" style="margin-bottom: 1em;">Select Home Screen Sections to import:</div>
                 <div class="listItemBodyText" style="margin-bottom: 1em;">These sections are created and submitted by community members like you!</div>
-                <div class="listItemBodyText secondary" style="margin-bottom: 1.5em;">Submit your own Home Screen Sections <a href="https://github.com/ranaldsgift/KefinTweaks/discussions/64" target="_blank" class="button-link">here.</a></div>
+                <div class="listItemBodyText secondary" style="margin-bottom: 1.5em;">Submit your own Home Screen Sections <a href="https://github.com/zenrac/KefinTweaks/discussions/64" target="_blank" class="button-link">here.</a></div>
                 
                 <div style="margin-bottom: 1.5em;">
                     <select id="communityCollectionSelect" class="emby-select-withcolor emby-select" style="width: 100%; padding: 0.5em; background: rgba(255,255,255,0.1); color: inherit; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;">

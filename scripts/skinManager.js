@@ -196,8 +196,8 @@
         
         // Match pattern: .../KefinTweaks/skins/{filename}.css
         // This works for various formats:
-        // - https://ranaldsgift.github.io/KefinTweaks/skins/elegantKefin.css
-        // - https://cdn.jsdelivr.net/gh/ranaldsgift/KefinTweaks@main/skins/elegantKefin.css
+        // - https://zenrac.github.io/KefinTweaks/skins/elegantKefin.css
+        // - https://cdn.jsdelivr.net/gh/zenrac/KefinTweaks@main/skins/elegantKefin.css
         // - https://selfhosted.com/KefinTweaks/skins/elegantKefin.css
         const kefinTweaksSkinPattern = /\/KefinTweaks\/skins\/([^\/\?]+\.css)(?:\?.*)?$/i;
         const match = normalized.match(kefinTweaksSkinPattern);
